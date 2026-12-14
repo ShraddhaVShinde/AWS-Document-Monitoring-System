@@ -55,6 +55,3 @@ EventBridge Scheduler → Lambda → S3 → SNS → Email
 - File validation.
 - Document approval workflow.
 - Monitoring dashboard.
-
-## Author
-Developed as a Python and AWS serverless project.
